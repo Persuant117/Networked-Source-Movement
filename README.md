@@ -58,9 +58,11 @@ Collision response projects velocity onto the contact plane, using the equivalen
 | [`PlayerPawn.cpp`](Source/HideAndSeek/Private/PlayerPawn.cpp) | Pawn composition, camera, input bindings and local simulation |
 | [`PlayerFPSController.cpp`](Source/HideAndSeek/Private/PlayerFPSController.cpp) | Enhanced Input mapping setup |
 
-## Design trade-offs and limitations
+## Design Trade-offs
 
-This is a prototype, not a production multiplayer movement framework. Remote pawns currently snap to authoritative states instead of interpolating. The network protocol does not yet capture historical yaw and crouch state in each saved move; input/timing validation, packet-loss handling and correction behavior need further qualification. The component's replication configuration also needs to be confirmed in the restored project.
+The movement system prioritizes responsive local simulation while maintaining server authority through client-side prediction, state reconciliation, and input replay.
+
+Future improvements include expanded movement-state serialization, stronger server-side input validation, and remote player interpolation. Additional testing under varying network conditions would help characterize correction behavior and packet-loss resilience.
 
 See [engineering notes and validation plan](docs/engineering-notes.md) for the specific limitations visible in the source and a proposed runtime test matrix.
 
