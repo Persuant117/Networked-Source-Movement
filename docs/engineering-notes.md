@@ -38,8 +38,6 @@ These are observations from static source inspection, not runtime bug reports.
 | Collision and steps | Velocity is projected onto the contact plane, but there is no full remaining-time slide solver. Step-up attempts use the original delta and do not fully roll back every partial move on failure. Verify slopes, tight corners and blocked step attempts. |
 | Frame-rate dependence | Per-frame delta times drive simulation and the send accumulator. There is no fixed simulation step or substepping; behavior under varying frame rates and hitches remains unverified. |
 
-Wall jumping is not included in this snapshot. No additional gameplay features are necessary to demonstrate the current architecture.
-
 ## Proposed runtime validation
 
 No Unreal Engine compilation or gameplay testing has been performed on the recovered snapshot as part of repository preparation. The tests below are a proposed plan, not results.
