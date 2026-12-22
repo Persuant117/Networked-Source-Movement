@@ -1,0 +1,25 @@
+# Unreal-generated output
+Binaries/
+DerivedDataCache/
+Intermediate/
+Saved/
+Build/
+.vs/
+.idea/
+.vscode/
+*.sln
+*.VC.db
+*.VC.opendb
+*.suo
+*.user
+*.log
+
+# Local-only configuration and credentials
+.env
+.env.*
+*.pem
+*.key
+
+# OS metadata
+.DS_Store
+Thumbs.db
