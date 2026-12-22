@@ -57,9 +57,6 @@ Collision response projects velocity onto the contact plane, using the equivalen
 | [`SourceMovementComponent.cpp`](Source/HideAndSeek/Private/SourceMovementComponent.cpp) | Simulation, collision, prediction, RPC handling and replay |
 | [`PlayerPawn.cpp`](Source/HideAndSeek/Private/PlayerPawn.cpp) | Pawn composition, camera, input bindings and local simulation |
 | [`PlayerFPSController.cpp`](Source/HideAndSeek/Private/PlayerFPSController.cpp) | Enhanced Input mapping setup |
-| [`HideAndSeek.Build.cs`](Source/HideAndSeek/HideAndSeek.Build.cs) | Unreal module dependencies |
-
-The original `HideAndSeek` module name is preserved to retain class and asset references.
 
 ## Design trade-offs and limitations
 
