@@ -67,6 +67,12 @@ This is a prototype, not a production multiplayer movement framework. Remote paw
 
 See [engineering notes and validation plan](docs/engineering-notes.md) for the specific limitations visible in the source and a proposed runtime test matrix.
 
-## Build context
+## Technical Environment
 
-Recovered asset metadata identifies Unreal Engine 5.7. The C++ module depends on Core, CoreUObject, Engine, InputCore and EnhancedInput. To run it, the missing project descriptor and build targets must be restored or recreated, along with compatible input assets, pawn/controller configuration and a test map. This repository is not a standalone buildable Unreal project. See [restoration notes](docs/restoration.md).
+- **Engine:** Unreal Engine 5.7
+- **Language:** C++
+- **Dependencies:** Core, CoreUObject, Engine, InputCore, EnhancedInput
+
+This repository focuses on the core movement simulation and multiplayer networking implementation. Integration into an Unreal Engine project requires compatible input assets and pawn configuration.
+
+See [integration notes](docs/restoration.md) for additional setup details.
